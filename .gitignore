@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pkl
+*.npy
+uploads/
+report/
