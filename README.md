@@ -54,10 +54,9 @@ FPDF	PDF report generation
 JSON	User and detection-history storage
 
 ▶️ Run the Application
+
 pip install -r requirements.txt
 streamlit run app.py
-The application will normally be available at:
-http://localhost:8501
 
 🧪 Train the Models
 Image Models
